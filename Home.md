@@ -1,6 +1,6 @@
 Welcome to the SmartOwl wiki!
 
-###[Configuracion]
+###Configuracion
 * [[Configuración de la aplicación]]
 
 ## Historias de usuario
