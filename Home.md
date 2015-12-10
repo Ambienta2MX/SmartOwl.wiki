@@ -1,7 +1,7 @@
 Welcome to the SmartOwl wiki!
 
-###[[Configuration]]
+###[Configuracion]
+* [[Configuración de la aplicación]]
 
 ## Historias de usuario
-
 - [[US1-Estándarizar información de diferentes fuentes]]
