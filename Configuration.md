@@ -1,4 +1,11 @@
-```javascript
-environments.dev.forecast.token=754371a499f300218874a3d937c09830  
-environments.dev.forecast.url=https://api.forecast.io/forecast
+Para ejecutar la aplicación se debe crear el archivo de configuración YAML en *$HOME/.ambienta2mx*, ejemplo:
+/Users/egjimenezg/.ambienta2mx/application-DEVELOPMENT.yml
+
+## Estructura del archivo application-DEVELOPMENT.yml
+
+```yaml
+modules:
+  path:
+    fastEagle: http://moduleUrl
+    hardAnt: http://moduleUrl
 ```
