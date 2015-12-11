@@ -9,3 +9,10 @@ modules:
     fastEagle: http://moduleUrl
     hardAnt: http://moduleUrl
 ```
+
+---
+Una vez creado el archivo ejecutar el comando
+
+```
+gradle bootRun -Dspring.config.location=$HOME/.ambienta2mx/application-DEVELOPMENT.yml
+```
