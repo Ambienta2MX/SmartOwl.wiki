@@ -11,8 +11,8 @@ modules:
 
 sources:
   forecast:
-    url:
-    token:
+    url: http://forecast.io
+    token: theCurrentToken
 ```
 
 ---
