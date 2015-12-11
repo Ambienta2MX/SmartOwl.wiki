@@ -13,6 +13,9 @@ sources:
   forecast:
     url: http://forecast.io
     token: theCurrentToken
+
+  airPollution:
+    url: http://sg1.aqicn.org/aqicn/cache/webwgt
 ```
 
 ---
