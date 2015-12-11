@@ -8,6 +8,11 @@ modules:
   path:
     fastEagle: http://moduleUrl
     hardAnt: http://moduleUrl
+
+sources:
+  forecast:
+    url:
+    token:
 ```
 
 ---
